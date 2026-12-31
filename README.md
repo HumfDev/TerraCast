@@ -1,3 +1,4 @@
+<!-- dc:last-synced: 2026-12-31 -->
 # TerraCast
 
 [![Hackathon](https://img.shields.io/badge/Databricks%20x%20University%20of%20Washington%20Hackathon-1st%20Place%20Winner-ff3621?style=for-the-badge&logo=databricks&logoColor=white)](https://devpost.com/software/terracast)
